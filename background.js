@@ -19,7 +19,8 @@ chrome.runtime.onInstalled.addListener(() => {
         "openx.net",
         "rubiconproject.com",
         "criteo.com",
-        "scorecardresearch.com"
+        "scorecardresearch.com",
+        "ads.youtube.com"
     ];
 
     const rules = adDomains.map((domain, index) => ({
